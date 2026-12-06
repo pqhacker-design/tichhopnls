@@ -1,0 +1,6 @@
+{
+  "name": "AI Lesson Integrator Pro",
+  "description": "Công cụ Tích hợp Năng lực số (TT 02/2025), Giáo dục AI (QĐ 2422) và An toàn mạng (CV 8717) vào Giáo án Word (.docx) chuẩn CV 5512 ở cấp độ OpenXML.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
